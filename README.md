@@ -1,79 +1,112 @@
-# DeepSeek Harness
+# dsh-multica
 
-English | [中文](README.zh.md)
+**0.2.1-alpha.2** · dsh 的多端工作区：桌面壳、Web、CLI 与插件体系，用于配置模型、会话和智能体运行时。
 
-> **Fork notice.** This repository is a fork of [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) (MIT, Copyright (c) 2026 DeepSeek), extended with a *team plane* (issue board, agents as teammates, run queue and daemon, integrations) whose feature set is modeled on [Multica](https://github.com/multica-ai/multica). It is a clean-room implementation and contains no Multica source code. The original MIT [LICENSE](LICENSE) is retained unchanged. See [docs/multica-alignment/PLAN.md](docs/multica-alignment/PLAN.md).
+## 界面截图
 
-DeepSeek Harness (`dsh`) is an open-source agent harness developed by [DeepSeek AI](https://deepseek.com).
+![模型设置](src/docs/user/guide/providers-models-page.zh.png)
 
-It is built on an **everything-is-a-plugin** architecture and powered by [Cordis](https://github.com/cordiverse/cordis), whose design is described in [_A Programming Paradigm for Spatiotemporal Composability_](https://arxiv.org/abs/2608.25512).
+*模型设置 / Model settings*
 
-Documentation: [https://deepseek-harness.github.io/deepseek-harness/](https://deepseek-harness.github.io/deepseek-harness/)
+![自定义模型提供商](src/docs/user/guide/providers-custom-form.zh.png)
 
-## Developer preview
+*自定义模型提供商 / Custom model provider form*
 
-DeepSeek Harness is in _developer preview_ and iterating rapidly. **THERE WILL BE COMPATIBILITY-BREAKING CHANGES.**
+![欢迎引导](src/packages/client/ui-settings-account/src/client/assets/onboarding-welcome-zh.png)
 
-Review the [safety notice](SAFETY.md) before running the project.
+*欢迎引导 / Onboarding welcome*
 
-## Run
+## 功能特性
 
-### Run from `npm`
+- 桌面端（Electron）、Web 与 CLI 共用一套包化运行时。
+- 模型提供商配置、内置插件、Agent 预设与账户引导。
+- 插件与能力缝合点、会话持久化、工具目录等，文档在 `src/docs/`。
+- 当前 npm 版本为 `0.2.1-alpha.2`（`@deepseek-ai/dsh-desktop` / `@deepseek-ai/dsh`）。
 
-Install `Node.js`, then run:
+## 技术栈
 
-```sh
-npx @deepseek-ai/dsh web
+- TypeScript 单仓库（pnpm / 多 package）
+- 桌面：Electron（`src/apps/desktop`）
+- Web：`src/apps/web`
+- CLI：`src/apps/cli`
+
+## 从源码运行
+
+源码在 `src/`。请先阅读 `src/README.md` 与 `src/docs/development.zh.md` 中的工作区命令。典型入口：
+
+```bash
+cd src
+# 按根 package.json / Makefile 安装并启动桌面或 Web
 ```
 
-The command starts the Web UI at `http://127.0.0.1:3080` by default and opens it in the default browser for a local launch. An SSH launch only prints the host URL because the SSH client or editor owns the local forwarded address. Pass `--no-open` to run the server without opening a browser. See [Web UI guide](docs/user/guide/index.md).
+用户指南中的模型配置截图见 `src/docs/user/guide/`。
 
-### Run from source
+## 文档
 
-To run from a repository checkout:
+- [源码 README](src/README.md)
+- [架构（中文）](src/docs/architecture.zh.md)
+- [开发（中文）](src/docs/development.zh.md)
+- [CLI 帮助（中文）](src/docs/cli-help.zh.md)
 
-```sh
-git clone https://github.com/deepseek-ai/deepseek-harness.git
-cd deepseek-harness
-pnpm install
-pnpm run build
-pnpm dsh web
+## 许可证
+
+相关 package.json（如 `src/package.json`、`src/apps/desktop/package.json`）声明为 MIT。仓库根目录未附带 LICENSE 文件。
+
+---
+
+## English
+
+# dsh-multica
+
+**0.2.1-alpha.2** · A multi-surface workspace for dsh: desktop shell, web app, CLI, and a plugin system for models, sessions, and agent runtimes.
+
+## Screenshots
+
+![Model settings](src/docs/user/guide/providers-models-page.zh.png)
+
+*模型设置 / Model settings*
+
+![Custom model provider form](src/docs/user/guide/providers-custom-form.zh.png)
+
+*自定义模型提供商 / Custom model provider form*
+
+![Onboarding welcome](src/packages/client/ui-settings-account/src/client/assets/onboarding-welcome-zh.png)
+
+*欢迎引导 / Onboarding welcome*
+
+## Features
+
+- Electron desktop, web, and CLI share one packaged runtime.
+- Model-provider setup, built-in plugins, agent presets, and account onboarding.
+- Plugin seams, session persistence, and tool catalogs are documented in `src/docs/`.
+- The npm version is `0.2.1-alpha.2` (`@deepseek-ai/dsh-desktop` / `@deepseek-ai/dsh`).
+
+## Tech stack
+
+- TypeScript 单仓库（pnpm / 多 package）
+- 桌面：Electron（`src/apps/desktop`）
+- Web：`src/apps/web`
+- CLI：`src/apps/cli`
+
+## Getting started
+
+Source is under `src/`. Start from `src/README.md` and `src/docs/development.md` for workspace commands. Typical entry:
+
+```bash
+cd src
+# Install and start desktop or web using the root package.json / Makefile
 ```
 
-`pnpm run build` prepares the repository artifacts. `pnpm dsh web` uses those built artifacts without rebuilding.
+User-guide screenshots for model setup are in `src/docs/user/guide/`.
 
-## Community and support
+## Documentation
 
-- Submit feedback or bug reports through [GitHub Discussions](https://github.com/deepseek-ai/deepseek-harness/discussions).
-- Add the [`dsh-plugin`](https://github.com/topics/dsh-plugin) topic to your plugin repository for discoverability.
-- Join <a href="https://discord.gg/4MrtZUhpxg">DeepSeek Harness Discord community</a>.
-
-## Contributing
-
-See [CONTRIBUTING.md](CONTRIBUTING.md).
-
-## Development
-
-Start with the [development guide](docs/development.md) and [architecture documentation](docs/architecture.md).
-
-`pnpm run dev:web` builds, serves, and rebuilds client bundles on source edits in one terminal, and `make help` lists the matching Make targets for Web and Desktop; the guide's application commands section owns the full table.
-
-For agents, follow [AGENTS.md](AGENTS.md).
-
-## Citation
-
-```bibtex
-@misc{deepseek-harness2026,
-  title={DeepSeek Harness: Everything is a Plugin},
-  author={DeepSeek-AI},
-  year={2026},
-  publisher={GitHub},
-  howpublished={\url{https://github.com/deepseek-ai/deepseek-harness}},
-}
-```
+- [源码 README](src/README.md)
+- [架构（中文）](src/docs/architecture.zh.md)
+- [开发（中文）](src/docs/development.zh.md)
+- [CLI 帮助（中文）](src/docs/cli-help.zh.md)
 
 ## License
 
-[MIT](LICENSE)
+Related package.json files (for example `src/package.json` and `src/apps/desktop/package.json`) declare MIT. There is no LICENSE file at the repository root.
 
-Third-party dependencies and their licenses are disclosed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
