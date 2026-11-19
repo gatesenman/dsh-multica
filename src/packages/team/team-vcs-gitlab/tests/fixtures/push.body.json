@@ -1,0 +1,8 @@
+{
+  "object_kind": "push",
+  "ref": "refs/heads/main",
+  "project": {
+    "path_with_namespace": "acme/backend/api"
+  },
+  "commits": []
+}

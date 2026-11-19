@@ -1,0 +1,5 @@
+{
+  "content-type": "application/json",
+  "x-gitlab-event": "Push Hook",
+  "x-gitlab-token": "fixture-webhook-secret"
+}

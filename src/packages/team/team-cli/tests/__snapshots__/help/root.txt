@@ -1,0 +1,27 @@
+dsh-team — command line for the dsh team plane
+
+Usage: dsh-team <command> [subcommand] [options]
+
+Commands:
+  login      Sign in to a team server and remember it
+  logout     Forget the stored token
+  whoami     Show the authenticated principal
+  workspace  List, create, select, and inspect workspaces
+  issue      Create, list, view, comment on, assign, and rerun issues
+  agent      List, create, configure, and archive agents
+  squad      List and create squads
+  skill      List and import skills
+  runtime    List runtimes and their models
+  run        Inspect runs: list, logs, cancel, retry
+  autopilot  Scheduled and webhook-triggered automations
+  daemon     Run the local agent daemon (`dsh --profile team-daemon`)
+
+Global options:
+  --server <url>             Team server origin (env DSH_TEAM_SERVER_URL)
+  --token <token>            Bearer token (env DSH_TEAM_TOKEN)
+  -w, --workspace <slug|id>  Workspace (env DSH_TEAM_WORKSPACE; default from `workspace use`)
+  -o, --output <text|json>   Output format (default text)
+  -h, --help                 Show help
+
+Environment: DSH_TEAM_SERVER_URL, DSH_TEAM_TOKEN, DSH_TEAM_WORKSPACE, DSH_TEAM_CONFIG.
+Run `dsh-team <command> --help` for details.

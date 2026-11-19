@@ -1,0 +1,9 @@
+Inspect runs: list, logs, cancel, retry
+
+Usage: dsh-team run <subcommand> [options]
+
+Subcommands:
+  list    List runs
+  logs    Print the run transcript (follow until it finishes)
+  cancel  Cancel a queued or running run
+  retry   Retry a failed or cancelled run

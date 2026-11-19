@@ -1,0 +1,19 @@
+# Team profile patch layer owned by workstream WS-C (docs/multica-alignment/PLAN.md).
+# Only WS-C edits this file.
+#
+# Host side: the runtime registry and daemon gateway (`ctx.teamRuntimes`).
+# Daemon side, embedded: `ctx.teamBackends` plus a daemon loop attached
+# in-process to `ctx.teamRuntimes` as the local owner, so `dsh --profile team`
+# executes runs without a separate daemon process. The dsh and CLI backends
+# register into it; CLI providers advertise only when their executable is found.
+- insert:
+    - id: team-runtime
+      name: '@deepseek-ai/dsh-team-runtime'
+    - id: team-daemon
+      name: '@deepseek-ai/dsh-team-daemon'
+      config:
+        mode: embedded
+    - id: team-backend-dsh
+      name: '@deepseek-ai/dsh-team-backend-dsh'
+    - id: team-backend-cli
+      name: '@deepseek-ai/dsh-team-backend-cli'

@@ -1,0 +1,1 @@
+{"envelope_id":"e-mention-thread","payload":{"event":{"type":"app_mention","text":"<@U0BOT> follow up","user":"U0HUMAN","ts":"1728500200.000400","thread_ts":"1728500100.000200","channel":"C0GENERAL","event_ts":"1728500200.000400"},"type":"event_callback","event_id":"Ev0MT"},"type":"events_api","retry_attempt":0}

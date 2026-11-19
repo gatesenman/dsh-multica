@@ -1,0 +1,1 @@
+{"cmd":"aibot_msg_callback","headers":{"req_id":"cb-req-3"},"body":{"msgid":"CAIQimg","aibotid":"aibfixture","chattype":"single","from":{"userid":"zhangsan"},"msgtype":"image","image":{"url":"https://example.invalid/img"}}}

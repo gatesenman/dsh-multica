@@ -1,0 +1,7 @@
+apiVersion: v2
+name: dsh-team
+description: dsh team plane server (`dsh --profile team`) with persistent storage behind a TLS Ingress, plus optional runtime daemons
+type: application
+version: 0.1.0
+appVersion: "0.2.1-alpha.2"
+keywords: [dsh, agents, issues, team]

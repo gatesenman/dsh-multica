@@ -1,0 +1,17 @@
+List issues
+
+Usage: dsh-team issue list [--status <s,…>] [--assignee <target>] [--project <id>] [--limit <n>]
+
+Options:
+  --status <s,…>       backlog, todo, in_progress, in_review, blocked, done, cancelled
+  --assignee <target>  me, agent:<name>, squad:<name>, member:<email>, or a bare name
+  --project <id>       Only issues of this project
+  --search <text>      Full-text filter
+  --limit <n>          Page size (default 50)
+
+Global options:
+  --server <url>             Team server origin (env DSH_TEAM_SERVER_URL)
+  --token <token>            Bearer token (env DSH_TEAM_TOKEN)
+  -w, --workspace <slug|id>  Workspace (env DSH_TEAM_WORKSPACE; default from `workspace use`)
+  -o, --output <text|json>   Output format (default text)
+  -h, --help                 Show help

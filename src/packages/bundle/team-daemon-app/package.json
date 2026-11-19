@@ -1,0 +1,46 @@
+{
+  "name": "@deepseek-ai/dsh-team-daemon-app",
+  "description": "The dsh team-daemon profile layer: runs team runs on this machine for a remote team Host (owned by WS-C)",
+  "version": "0.2.1-alpha.2",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/bundle/team-daemon-app"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "cordis.patch.yml",
+    "lib/types/**/*.d.ts"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-team-contracts": "workspace:*",
+    "@deepseek-ai/dsh-team-daemon": "workspace:*",
+    "@deepseek-ai/dsh-team-backend-dsh": "workspace:*",
+    "@deepseek-ai/dsh-team-backend-cli": "workspace:*"
+  }
+}

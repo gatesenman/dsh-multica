@@ -1,0 +1,35 @@
+{
+  "object_kind": "merge_request",
+  "event_type": "merge_request",
+  "user": {
+    "id": 3,
+    "name": "Lab Dev",
+    "username": "lab-dev"
+  },
+  "project": {
+    "id": 77,
+    "name": "api",
+    "path_with_namespace": "acme/backend/api",
+    "web_url": "https://gitlab.example.com/acme/backend/api"
+  },
+  "object_attributes": {
+    "id": 9900,
+    "iid": 5,
+    "title": "Rework sessions",
+    "description": "Fixes DSH-21 and mentions DSH-22.",
+    "source_branch": "feature/sessions",
+    "target_branch": "main",
+    "state": "merged",
+    "draft": false,
+    "work_in_progress": false,
+    "merge_status": "can_be_merged",
+    "detailed_merge_status": "not_open",
+    "url": "https://gitlab.example.com/acme/backend/api/-/merge_requests/5",
+    "action": "merge",
+    "head_pipeline": {
+      "id": 32,
+      "status": "success"
+    }
+  },
+  "labels": []
+}

@@ -1,0 +1,1 @@
+{"specVersion":"1.0","type":"SYSTEM","headers":{"appId":"app-fixture","connectionId":"conn-1","contentType":"application/json","messageId":"sys-ping-1","time":"1728500200000","topic":"ping"},"data":"{\"opaque\":\"3f2b\"}"}

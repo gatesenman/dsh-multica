@@ -1,0 +1,13 @@
+Queue a fresh run of the assigned (or named) agent
+
+Usage: dsh-team issue rerun <key|id> [--agent <name>]
+
+Options:
+  --agent <name>  Run this agent instead of the assignee
+
+Global options:
+  --server <url>             Team server origin (env DSH_TEAM_SERVER_URL)
+  --token <token>            Bearer token (env DSH_TEAM_TOKEN)
+  -w, --workspace <slug|id>  Workspace (env DSH_TEAM_WORKSPACE; default from `workspace use`)
+  -o, --output <text|json>   Output format (default text)
+  -h, --help                 Show help

@@ -1,0 +1,49 @@
+# Team profile patch layer owned by workstream WS-F (docs/multica-alignment/PLAN.md).
+# Only WS-F edits this file.
+- insert:
+    # REST + SSE surface of the team plane at /api/team/v1 over the ctx.team* services.
+    # The team profile is a multi-user server: requests authenticate through teamAuth
+    # (WS-A). localOwner stays off; it is for single-user desktop compositions only.
+    - id: team-api
+      name: '@deepseek-ai/dsh-team-api'
+      config:
+        localOwner: false
+        maxBodyBytes: 1048576
+        heartbeatMs: 25000
+
+    # Browser team plane: ctx.teamClient mirrors the selected workspace from
+    # /api/team/v1 and keeps it live over /api/team/v1/events.
+    - id: ui-team-client
+      name: '@deepseek-ai/dsh-client-ui-team-client'
+
+    # Board main panel: workspace switcher, kanban/list, inbox, issue detail
+    # (mention composer + trigger preview, activity, execution log, PR cards).
+    - id: ui-team-board
+      name: '@deepseek-ai/dsh-client-ui-team-board'
+
+    # Agents main panel: agents (Access, model picker), squads, skills, runtimes.
+    - id: ui-team-agents
+      name: '@deepseek-ai/dsh-client-ui-team-agents'
+
+    # Projects main panel: list, create/edit with resources (repos, local
+    # directories), live progress, and linked issues.
+    - id: ui-team-projects
+      name: '@deepseek-ai/dsh-client-ui-team-projects'
+
+    # Autopilots main panel: cron + IANA time zone editor with next-run preview,
+    # webhook URL reveal/rotate, run history, deliveries + replay, run now, pause.
+    - id: ui-team-autopilots
+      name: '@deepseek-ai/dsh-client-ui-team-autopilots'
+
+    # Chat main panel: private multi-turn chat with an agent, /clear boundary,
+    # project context, and the run streamed live over SSE.
+    - id: ui-team-chat
+      name: '@deepseek-ai/dsh-client-ui-team-chat'
+
+    # Inbox main panel: items merged per issue, read/archive, filters, open on the board.
+    - id: ui-team-inbox
+      name: '@deepseek-ai/dsh-client-ui-team-inbox'
+
+    # Settings main panel: members and roles, code integrations (VCS), IM channels.
+    - id: ui-team-settings
+      name: '@deepseek-ai/dsh-client-ui-team-settings'

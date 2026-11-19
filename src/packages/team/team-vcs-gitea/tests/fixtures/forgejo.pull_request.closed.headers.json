@@ -1,0 +1,8 @@
+{
+  "content-type": "application/json",
+  "x-forgejo-event": "pull_request",
+  "x-forgejo-delivery": "e2f1c0aa-2222-4f00-8000-000000000002",
+  "x-forgejo-signature": "bb454b74df4c87ba87838d8a808f1f440df71830dddc4da3d775e6028c622c3b",
+  "x-gitea-event": "pull_request",
+  "x-gitea-signature": "bb454b74df4c87ba87838d8a808f1f440df71830dddc4da3d775e6028c622c3b"
+}

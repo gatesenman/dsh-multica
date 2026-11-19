@@ -1,0 +1,8 @@
+List runtimes and their models
+
+Usage: dsh-team runtime <subcommand> [options]
+
+Subcommands:
+  list        List runtimes
+  view        Show one runtime and its models
+  visibility  Share a runtime with the workspace

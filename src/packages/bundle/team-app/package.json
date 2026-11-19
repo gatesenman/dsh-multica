@@ -1,0 +1,91 @@
+{
+  "name": "@deepseek-ai/dsh-team-app",
+  "description": "The dsh team profile layer: team-plane services over dsh-base + dsh-web-app, one patch file per workstream",
+  "version": "0.2.1-alpha.2",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/bundle/team-app"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./patches/ws-a.patch.yml": "./patches/ws-a.patch.yml",
+    "./patches/ws-b.patch.yml": "./patches/ws-b.patch.yml",
+    "./patches/ws-c.patch.yml": "./patches/ws-c.patch.yml",
+    "./patches/ws-d.patch.yml": "./patches/ws-d.patch.yml",
+    "./patches/ws-e.patch.yml": "./patches/ws-e.patch.yml",
+    "./patches/ws-f.patch.yml": "./patches/ws-f.patch.yml",
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "patches/ws-a.patch.yml",
+    "patches/ws-b.patch.yml",
+    "patches/ws-c.patch.yml",
+    "patches/ws-d.patch.yml",
+    "patches/ws-e.patch.yml",
+    "patches/ws-f.patch.yml",
+    "lib/types/**/*.d.ts"
+  ],
+  "license": "MIT",
+  "dsh": {
+    "bundle": {
+      "patch": [
+        "./patches/ws-a.patch.yml",
+        "./patches/ws-b.patch.yml",
+        "./patches/ws-c.patch.yml",
+        "./patches/ws-d.patch.yml",
+        "./patches/ws-e.patch.yml",
+        "./patches/ws-f.patch.yml"
+      ]
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "workspace:~"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "workspace:~"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-client-ui-team-agents": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-autopilots": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-board": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-chat": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-client": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-inbox": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-projects": "workspace:*",
+    "@deepseek-ai/dsh-client-ui-team-settings": "workspace:*",
+    "@deepseek-ai/dsh-storage-sqlite": "workspace:*",
+    "@deepseek-ai/dsh-team-agents": "workspace:*",
+    "@deepseek-ai/dsh-team-api": "workspace:*",
+    "@deepseek-ai/dsh-team-auth": "workspace:*",
+    "@deepseek-ai/dsh-team-autopilot": "workspace:*",
+    "@deepseek-ai/dsh-team-backend-cli": "workspace:*",
+    "@deepseek-ai/dsh-team-backend-dsh": "workspace:*",
+    "@deepseek-ai/dsh-team-board": "workspace:*",
+    "@deepseek-ai/dsh-team-channel-dingtalk": "workspace:*",
+    "@deepseek-ai/dsh-team-channel-lark": "workspace:*",
+    "@deepseek-ai/dsh-team-channel-slack": "workspace:*",
+    "@deepseek-ai/dsh-team-channel-telegram": "workspace:*",
+    "@deepseek-ai/dsh-team-channel-wecom": "workspace:*",
+    "@deepseek-ai/dsh-team-channels": "workspace:*",
+    "@deepseek-ai/dsh-team-cli": "workspace:*",
+    "@deepseek-ai/dsh-team-contracts": "workspace:*",
+    "@deepseek-ai/dsh-team-daemon": "workspace:*",
+    "@deepseek-ai/dsh-team-dispatch": "workspace:*",
+    "@deepseek-ai/dsh-team-runs": "workspace:*",
+    "@deepseek-ai/dsh-team-runtime": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs-gitea": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs-github": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs-gitlab": "workspace:*"
+  }
+}

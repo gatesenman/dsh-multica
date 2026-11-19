@@ -1,0 +1,1 @@
+{"specVersion":"1.0","type":"SYSTEM","headers":{"contentType":"application/json","messageId":"sys-disc-1","topic":"disconnect"},"data":"{\"reason\":\"server restart\"}"}

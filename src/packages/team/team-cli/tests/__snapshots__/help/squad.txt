@@ -1,0 +1,8 @@
+List and create squads
+
+Usage: dsh-team squad <subcommand> [options]
+
+Subcommands:
+  list    List squads
+  view    Show one squad
+  create  Create a squad

@@ -1,0 +1,1 @@
+{"schema":"2.0","header":{"event_id":"ev_react","event_type":"im.message.reaction.created_v1"},"event":{"message_id":"om_p2p_1","reaction_type":{"emoji_type":"THUMBSUP"}}}

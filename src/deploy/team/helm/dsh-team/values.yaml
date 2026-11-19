@@ -1,0 +1,70 @@
+image:
+  repository: dsh-team
+  tag: local
+  pullPolicy: IfNotPresent
+imagePullSecrets: []
+
+# Public host name; the Ingress serves it over TLS and the server advertises https://<host>.
+host: team.example.com
+
+server:
+  port: 3080
+  resources:
+    requests: { cpu: 250m, memory: 512Mi }
+    limits: { memory: 2Gi }
+  # Extra environment (model keys belong in secret.env below).
+  env: {}
+  extraArgs: []
+  nodeSelector: {}
+  tolerations: []
+  affinity: {}
+
+# The dsh home (sqlite databases, sessions, profile) lives on this volume. The
+# server is a single writer: the Deployment uses the Recreate strategy and one replica.
+persistence:
+  enabled: true
+  storageClass: ""
+  accessMode: ReadWriteOnce
+  size: 10Gi
+  existingClaim: ""
+
+ingress:
+  enabled: true
+  className: ""
+  annotations:
+    # SSE (/api/team/v1/events) must not be buffered or cut at the default 60s.
+    nginx.ingress.kubernetes.io/proxy-buffering: "off"
+    nginx.ingress.kubernetes.io/proxy-read-timeout: "3600"
+    nginx.ingress.kubernetes.io/proxy-body-size: "16m"
+    # cert-manager.io/cluster-issuer: letsencrypt
+  tls:
+    # Secret holding the certificate for `host` (created by cert-manager or by hand).
+    secretName: dsh-team-tls
+
+# Values stored in a Secret and exposed to the server as environment variables.
+secret:
+  create: true
+  existingSecret: ""
+  env: {}
+  #   DEEPSEEK_API_KEY: sk-...
+
+# Optional runtime machines running `dsh --profile team-daemon` in-cluster.
+daemon:
+  enabled: false
+  replicas: 1
+  # Token the daemon authenticates with (stored in the chart Secret as DSH_TEAM_TOKEN).
+  token: ""
+  resources:
+    requests: { cpu: 500m, memory: 1Gi }
+    limits: { memory: 4Gi }
+  persistence:
+    size: 20Gi
+
+podSecurityContext:
+  runAsUser: 10001
+  runAsGroup: 10001
+  fsGroup: 10001
+  runAsNonRoot: true
+securityContext:
+  allowPrivilegeEscalation: false
+  capabilities: { drop: [ALL] }

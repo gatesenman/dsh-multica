@@ -1,0 +1,368 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`dsh-team against the team API (fakes) > cancels, retries, and prints run logs 1`] = `
+"[status] queued
+Looking at the login handler.
+→ read {"path":"src/login.ts"}
+← ok export function login() {}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > delegates daemon start to \`dsh --profile team-daemon\` with the server and token in env 1`] = `
+"{
+  "command": "dsh",
+  "args": [
+    "--profile",
+    "team-daemon"
+  ],
+  "env": {
+    "DSH_TEAM_SERVER_URL": "http://server",
+    "DSH_TEAM_TOKEN": "***"
+  }
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > agent create 1`] = `
+"{
+  "description": "",
+  "instructions": "",
+  "conversationStarters": [],
+  "runtimeId": null,
+  "model": "deepseek/deepseek-chat",
+  "thinkingLevel": null,
+  "skillIds": [],
+  "access": {
+    "mode": "workspace"
+  },
+  "maxConcurrentRuns": 6,
+  "envCredentialRefs": {},
+  "extraCliArgs": [],
+  "mcpServers": [],
+  "name": "Builder",
+  "provider": "dsh",
+  "id": "agt_#1",
+  "workspaceId": "wsp_#1",
+  "ownerId": "usr_#1",
+  "archived": false,
+  "createdAt": "<ts>",
+  "updatedAt": "<ts>"
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > autopilot create 1`] = `
+"{
+  "autopilot": {
+    "name": "Nightly triage",
+    "runbook": "Triage new issues",
+    "assignee": {
+      "kind": "agent",
+      "agentId": "agt_#1"
+    },
+    "projectId": null,
+    "mode": "create_issue",
+    "subscriberIds": [],
+    "collaboratorIds": [],
+    "triggers": [
+      {
+        "id": "trg_#1",
+        "kind": "schedule",
+        "cron": "0 9 * * 1-5",
+        "timeZone": "Asia/Shanghai",
+        "enabled": true
+      }
+    ],
+    "id": "apl_#1",
+    "workspaceId": "wsp_#1",
+    "createdBy": "usr_#1",
+    "createdAt": "<ts>",
+    "status": "active",
+    "pausedReason": null
+  },
+  "webhookTokens": {}
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > issue comment 1`] = `
+"{
+  "id": "cmt_#1",
+  "issueId": "iss_#1",
+  "workspaceId": "wsp_#1",
+  "parentId": null,
+  "author": {
+    "kind": "member",
+    "userId": "usr_#1"
+  },
+  "body": "Please add a test",
+  "mentions": [],
+  "isNote": false,
+  "createdAt": "<ts>",
+  "editedAt": null
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > issue create assigned 1`] = `
+"{
+  "id": "iss_#1",
+  "workspaceId": "wsp_#1",
+  "number": 1,
+  "title": "Fix the login bug",
+  "description": "",
+  "status": "todo",
+  "priority": "high",
+  "assignee": {
+    "kind": "agent",
+    "agentId": "agt_#1"
+  },
+  "projectId": null,
+  "parentId": null,
+  "labelIds": [],
+  "properties": {},
+  "dueDate": null,
+  "createdBy": {
+    "kind": "member",
+    "userId": "usr_#1"
+  },
+  "createdAt": "<ts>",
+  "updatedAt": "<ts>",
+  "position": "a000001"
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > issue list 1`] = `
+"{
+  "items": [
+    {
+      "id": "iss_#1",
+      "workspaceId": "wsp_#1",
+      "number": 1,
+      "title": "Fix the login bug",
+      "description": "",
+      "status": "todo",
+      "priority": "high",
+      "assignee": {
+        "kind": "agent",
+        "agentId": "agt_#1"
+      },
+      "projectId": null,
+      "parentId": null,
+      "labelIds": [],
+      "properties": {},
+      "dueDate": null,
+      "createdBy": {
+        "kind": "member",
+        "userId": "usr_#1"
+      },
+      "createdAt": "<ts>",
+      "updatedAt": "<ts>",
+      "position": "a000001"
+    }
+  ],
+  "nextCursor": null
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > issue status 1`] = `
+"{
+  "id": "iss_#1",
+  "workspaceId": "wsp_#1",
+  "number": 1,
+  "title": "Fix the login bug",
+  "description": "",
+  "status": "in_review",
+  "priority": "high",
+  "assignee": {
+    "kind": "agent",
+    "agentId": "agt_#1"
+  },
+  "projectId": null,
+  "parentId": null,
+  "labelIds": [],
+  "properties": {},
+  "dueDate": null,
+  "createdBy": {
+    "kind": "member",
+    "userId": "usr_#1"
+  },
+  "createdAt": "<ts>",
+  "updatedAt": "<ts>",
+  "position": "a000001"
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > issue view 1`] = `
+"{
+  "issue": {
+    "id": "iss_#1",
+    "workspaceId": "wsp_#1",
+    "number": 1,
+    "title": "Fix the login bug",
+    "description": "",
+    "status": "todo",
+    "priority": "high",
+    "assignee": {
+      "kind": "agent",
+      "agentId": "agt_#1"
+    },
+    "projectId": null,
+    "parentId": null,
+    "labelIds": [],
+    "properties": {},
+    "dueDate": null,
+    "createdBy": {
+      "kind": "member",
+      "userId": "usr_#1"
+    },
+    "createdAt": "<ts>",
+    "updatedAt": "<ts>",
+    "position": "a000001"
+  },
+  "comments": [],
+  "runs": [
+    {
+      "id": "run_#1",
+      "workspaceId": "wsp_#1",
+      "agentId": "agt_#1",
+      "trigger": {
+        "kind": "assignment",
+        "issueId": "iss_#1"
+      },
+      "status": "queued",
+      "runtimeId": null,
+      "attempt": 1,
+      "maxAttempts": 2,
+      "failureReason": null,
+      "failureMessage": null,
+      "backendSessionRef": null,
+      "workdir": null,
+      "notBefore": null,
+      "createdAt": "<ts>",
+      "claimedAt": null,
+      "startedAt": null,
+      "finishedAt": null,
+      "usage": null,
+      "resultSummary": null
+    }
+  ]
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > run list 1`] = `
+"{
+  "items": [
+    {
+      "id": "run_#1",
+      "workspaceId": "wsp_#1",
+      "agentId": "agt_#1",
+      "trigger": {
+        "kind": "assignment",
+        "issueId": "iss_#1"
+      },
+      "status": "queued",
+      "runtimeId": null,
+      "attempt": 1,
+      "maxAttempts": 2,
+      "failureReason": null,
+      "failureMessage": null,
+      "backendSessionRef": null,
+      "workdir": null,
+      "notBefore": null,
+      "createdAt": "<ts>",
+      "claimedAt": null,
+      "startedAt": null,
+      "finishedAt": null,
+      "usage": null,
+      "resultSummary": null
+    }
+  ],
+  "nextCursor": null
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > runtime list 1`] = `
+"[
+  {
+    "id": "rtm_#1",
+    "workspaceId": "wsp_#1",
+    "ownerId": "usr_#1",
+    "machineId": "mch_#1",
+    "machineLabel": "build-box",
+    "provider": "dsh",
+    "profileName": null,
+    "cliVersion": "0.2.1",
+    "visibility": "private",
+    "availability": "online",
+    "lastHeartbeatAt": "<ts>",
+    "maxConcurrentRuns": 20,
+    "models": [
+      "deepseek/deepseek-chat",
+      "deepseek/deepseek-reasoner"
+    ]
+  }
+]
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > squad create 1`] = `
+"{
+  "name": "Core",
+  "leaderAgentId": "agt_#1",
+  "members": [
+    {
+      "kind": "agent",
+      "agentId": "agt_#1",
+      "role": ""
+    }
+  ],
+  "instructions": "",
+  "id": "sqd_#1",
+  "workspaceId": "wsp_#1",
+  "createdBy": "usr_#1",
+  "archived": false,
+  "createdAt": "<ts>"
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > drives a workspace end to end with --output json > workspace list 1`] = `
+"[
+  {
+    "id": "wsp_#1",
+    "slug": "acme",
+    "name": "acme",
+    "issuePrefix": "ACME",
+    "description": "",
+    "context": "",
+    "createdAt": "<ts>",
+    "archived": false
+  }
+]
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > logs in with a token and persists server + token with mode 0600 1`] = `
+"{
+  "server": "http://server",
+  "user": {
+    "id": "usr_#1",
+    "email": "ada.owner@example.com",
+    "displayName": "Ada Owner",
+    "createdAt": "<ts>"
+  }
+}
+"
+`;
+
+exports[`dsh-team against the team API (fakes) > renders text tables 1`] = `
+"KEY     STATUS     PRIORITY  ASSIGNEE  TITLE
+ACME-1  in_review  high      @Builder  Fix the login bug
+"
+`;

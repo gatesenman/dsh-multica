@@ -1,0 +1,14 @@
+Create a workspace
+
+Usage: dsh-team workspace create <slug> --name <name> --prefix <PREFIX>
+
+Options:
+  --name <name>      Display name (default: the slug)
+  --prefix <PREFIX>  Issue key prefix, e.g. ENG
+
+Global options:
+  --server <url>             Team server origin (env DSH_TEAM_SERVER_URL)
+  --token <token>            Bearer token (env DSH_TEAM_TOKEN)
+  -w, --workspace <slug|id>  Workspace (env DSH_TEAM_WORKSPACE; default from `workspace use`)
+  -o, --output <text|json>   Output format (default text)
+  -h, --help                 Show help

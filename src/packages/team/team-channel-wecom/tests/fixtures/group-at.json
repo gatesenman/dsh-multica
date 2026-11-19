@@ -1,0 +1,1 @@
+{"cmd":"aibot_msg_callback","headers":{"req_id":"cb-req-2"},"body":{"msgid":"CAIQgroup1","aibotid":"aibfixture","chatid":"wrkSFfCgAAfixture","chattype":"group","from":{"userid":"zhangsan"},"msgtype":"text","text":{"content":"@DSH助手 /issue 修复登录"}}}

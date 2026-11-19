@@ -1,0 +1,19 @@
+# Bilingual-pair consistency record for team-cli.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/team-cli.md
+/drive-the-team-plane-from-the-command-line:
+  en: e4420b79a2b5b44e
+  zh: 478ba12973e71603
+/drive-the-team-plane-from-the-command-line/sign-in:
+  en: 5240fdb77fe577cf
+  zh: 93de6c504ab5585b
+/drive-the-team-plane-from-the-command-line/everyday-commands:
+  en: 9b40aeb06fc6e39b
+  zh: 68bfdaccba9f571e
+/drive-the-team-plane-from-the-command-line/machine-readable-output:
+  en: 1ecd5bb229b065fc
+  zh: 782365d083344137
+/drive-the-team-plane-from-the-command-line/run-a-runtime-daemon:
+  en: 119289a6ba36e7a3
+  zh: f0de01dc13ccc45e

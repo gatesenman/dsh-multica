@@ -1,0 +1,11 @@
+List, create, select, and inspect workspaces
+
+Usage: dsh-team workspace <subcommand> [options]
+
+Subcommands:
+  list     List your workspaces
+  create   Create a workspace
+  use      Set the default workspace
+  view     Show the current workspace
+  members  List members and roles
+  invite   Invite a member

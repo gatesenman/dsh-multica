@@ -1,0 +1,30 @@
+# Test-only overlay over the shipped `team` profile (base + web-app + team-app).
+# It owns only: the mock DeepSeek endpoint, an ephemeral webserver port, no
+# browser launch or client bundles, and the embedded daemon's directories/workspace.
+- id: web-runtime
+  disabled: true
+
+# Browser-facing rows: profile HMR needs a launcher readiness signal and the
+# client module host needs built browser bundles; neither is under test.
+- id: hmr
+  disabled: true
+
+- id: modules
+  disabled: true
+
+- id: webserver
+  config:
+    host: 127.0.0.1
+    port: 0
+
+- id: llm-deepseek
+  config:
+    baseURL: !!js process.env.DSH_TEST_MOCK_LLM_URL
+
+- id: team-daemon
+  config:
+    mode: embedded
+    stateDir: !!js "process.cwd() + '/daemon-state'"
+    workspacesRoot: !!js "process.cwd() + '/work'"
+    workspaceIds: [ws_1]
+    heartbeatIntervalMs: 200

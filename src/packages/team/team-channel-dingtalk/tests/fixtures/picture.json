@@ -1,0 +1,1 @@
+{"specVersion":"1.0","type":"CALLBACK","headers":{"contentType":"application/json","messageId":"msg-pic","topic":"/v1.0/im/bot/messages/get"},"data":"{\"conversationId\":\"cidSingle==\",\"msgId\":\"msgPic\",\"senderStaffId\":\"staff001\",\"conversationType\":\"1\",\"content\":{\"downloadCode\":\"fixture\"},\"msgtype\":\"picture\"}"}

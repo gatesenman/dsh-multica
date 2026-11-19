@@ -1,0 +1,6 @@
+Run the local agent daemon (`dsh --profile team-daemon`)
+
+Usage: dsh-team daemon <subcommand> [options]
+
+Subcommands:
+  start  Run `dsh --profile team-daemon` connected to the server

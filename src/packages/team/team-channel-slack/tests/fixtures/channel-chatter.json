@@ -1,0 +1,1 @@
+{"envelope_id":"e-chatter","payload":{"event":{"type":"message","text":"lunch?","user":"U0HUMAN","ts":"1728500300.000500","channel":"C0GENERAL","event_ts":"1728500300.000500","channel_type":"channel"},"type":"event_callback","event_id":"Ev0CHAT"},"type":"events_api","retry_attempt":0}

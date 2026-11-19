@@ -1,0 +1,12 @@
+Create, list, view, comment on, assign, and rerun issues
+
+Usage: dsh-team issue <subcommand> [options]
+
+Subcommands:
+  list     List issues
+  create   Create an issue (assigning an agent starts a run)
+  view     Show an issue with its comments and runs
+  comment  Comment on an issue (@mentions trigger agents)
+  assign   Assign to an agent, squad, or member (`none` unassigns)
+  status   Move an issue to a status
+  rerun    Queue a fresh run of the assigned (or named) agent

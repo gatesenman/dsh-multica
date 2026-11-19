@@ -1,0 +1,1 @@
+{"envelope_id":"e-edit","payload":{"event":{"type":"message","subtype":"message_changed","channel":"D0DMCHAN","channel_type":"im","ts":"1728500500.000700","message":{"text":"edited","user":"U0HUMAN"}},"type":"event_callback","event_id":"Ev0EDIT"},"type":"events_api","retry_attempt":0}

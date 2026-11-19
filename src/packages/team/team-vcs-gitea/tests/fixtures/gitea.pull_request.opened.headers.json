@@ -1,0 +1,9 @@
+{
+  "content-type": "application/json",
+  "x-gitea-event": "pull_request",
+  "x-gitea-event-type": "pull_request",
+  "x-gitea-delivery": "e2f1c0aa-2222-4f00-8000-000000000001",
+  "x-gitea-signature": "50601dbdd9ec12bca9ef40bed2fa1767aab668b41ca12b56119071be9ee7fe82",
+  "x-gogs-event": "pull_request",
+  "x-gogs-signature": "50601dbdd9ec12bca9ef40bed2fa1767aab668b41ca12b56119071be9ee7fe82"
+}

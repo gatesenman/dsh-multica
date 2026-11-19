@@ -1,0 +1,19 @@
+Create an autopilot
+
+Usage: dsh-team autopilot create <name> (--agent <name>|--squad <name>) --runbook <text|-> [--cron <expr> --tz <zone>] [--webhook]
+
+Options:
+  --agent <name>      Assign runs to this agent
+  --squad <name>      Assign runs to this squad
+  --runbook <text|->  What the agent should do
+  --mode <mode>       create_issue (default) or run_only
+  --cron <expr>       Schedule (5-field cron)
+  --tz <zone>         IANA time zone for --cron (default UTC)
+  --webhook           Add a webhook trigger; the URL token prints once
+
+Global options:
+  --server <url>             Team server origin (env DSH_TEAM_SERVER_URL)
+  --token <token>            Bearer token (env DSH_TEAM_TOKEN)
+  -w, --workspace <slug|id>  Workspace (env DSH_TEAM_WORKSPACE; default from `workspace use`)
+  -o, --output <text|json>   Output format (default text)
+  -h, --help                 Show help

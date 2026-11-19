@@ -1,0 +1,5 @@
+{
+  "content-type": "application/json",
+  "x-gitea-event": "issue_comment",
+  "x-gitea-signature": "9bdb31d706d2a2202590eaf60d06999d2cb8b6e73034f2101087513b18bacfc5"
+}

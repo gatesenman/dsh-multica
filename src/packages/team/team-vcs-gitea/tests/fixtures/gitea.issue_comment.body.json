@@ -1,0 +1,15 @@
+{
+  "action": "created",
+  "issue": {
+    "number": 3
+  },
+  "comment": {
+    "body": "nice"
+  },
+  "repository": {
+    "id": 12,
+    "name": "infra",
+    "full_name": "acme/infra",
+    "html_url": "https://git.example.org/acme/infra"
+  }
+}

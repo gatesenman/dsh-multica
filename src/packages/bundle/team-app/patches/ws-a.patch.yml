@@ -1,0 +1,40 @@
+# Team profile patch layer owned by workstream WS-A (docs/multica-alignment/PLAN.md).
+# Only WS-A edits this file.
+#
+# Identity (ctx.teamAuth / teamWorkspaces / teamAccess + /api/team/auth routes)
+# and the work graph (ctx.teamBoard), stored in one SQLite database under the
+# Harness home. The base layer already mounts storage + storage-domain over the
+# json backend; this layer adds the sqlite backend and routes the team-plane
+# domains to it. A patch replaces a row's whole config, so the storage-domain
+# row below restates base's `backend: json` and routes EVERY planned team
+# domain (not just WS-A's) so later workstreams need not patch the row again
+# (see CONTRACT-REQUESTS.md, WS-A). The integrator owns these two shared rows:
+# every storage domain a team package defines must be listed under `routes`.
+- insert:
+    - id: storage-sqlite
+      name: '@deepseek-ai/dsh-storage-sqlite'
+      config:
+        path: !!js dshHomePath('team', 'team.db')
+
+    - id: team-auth
+      name: '@deepseek-ai/dsh-team-auth'
+
+    - id: team-board
+      name: '@deepseek-ai/dsh-team-board'
+
+- id: storage-domain
+  name: '@deepseek-ai/dsh-storage-domain'
+  config:
+    backend: json
+    routes:
+      team_identity: sqlite
+      team_workspaces: sqlite
+      team_board: sqlite
+      team_agents: sqlite
+      team_runs: sqlite
+      team_chat: sqlite
+      team_dispatch: sqlite
+      team_runtime: sqlite
+      team_autopilot: sqlite
+      team_vcs: sqlite
+      team_channels: sqlite

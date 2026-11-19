@@ -1,0 +1,31 @@
+# Team profile patch layer owned by workstream WS-D (docs/multica-alignment/PLAN.md).
+# Only WS-D edits this file.
+#
+# Autopilots (ctx.teamAutopilots) and Git host integrations (ctx.teamVcs plus
+# the GitHub, GitLab, and Gitea/Forgejo providers). Both services need the
+# base layer's storage-domain and credentials rows and the web-app layer's
+# webserver row; they read the other team services (board, runs, agents,
+# access, workspaces, runtimes) through ctx.get, so they mount before WS-A/B/C
+# land and resolve them at call time. Webhook ingress:
+#   /api/team/hooks/autopilot/<token>   (team-autopilot)
+#   /api/team/hooks/vcs/<connectionId>  (team-vcs)
+- insert:
+    - id: team-autopilot
+      name: '@deepseek-ai/dsh-team-autopilot'
+      config:
+        scheduler: true
+
+    # Webhook URLs default to the listener origin; set `publicBaseUrl` in a
+    # later layer when the Host sits behind a proxy or tunnel.
+    - id: team-vcs
+      name: '@deepseek-ai/dsh-team-vcs'
+
+    - id: team-vcs-github
+      name: '@deepseek-ai/dsh-team-vcs-github'
+
+    - id: team-vcs-gitlab
+      name: '@deepseek-ai/dsh-team-vcs-gitlab'
+
+    # One package, two provider kinds: `gitea` and `forgejo`.
+    - id: team-vcs-gitea
+      name: '@deepseek-ai/dsh-team-vcs-gitea'

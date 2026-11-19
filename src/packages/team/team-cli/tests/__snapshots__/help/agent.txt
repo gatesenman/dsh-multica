@@ -1,0 +1,10 @@
+List, create, configure, and archive agents
+
+Usage: dsh-team agent <subcommand> [options]
+
+Subcommands:
+  list     List agents you can see
+  view     Show one agent
+  create   Create an agent
+  set      Update agent settings
+  archive  Archive (or restore) an agent

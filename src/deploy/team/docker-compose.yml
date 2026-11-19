@@ -1,0 +1,72 @@
+# dsh team server behind TLS, with persistent storage.
+#
+#   docker compose -f deploy/team/docker-compose.yml up -d --build
+#   curl -fsSk https://localhost/api/team/v1/health
+#
+# Optional runtime machine in the same project:
+#   DSH_TEAM_TOKEN=<daemon token> docker compose -f deploy/team/docker-compose.yml --profile daemon up -d
+#
+# Settings (shell env or deploy/team/.env):
+#   DSH_TEAM_DOMAIN   public host name (default localhost → Caddy internal CA)
+#   DSH_TEAM_TOKEN    token the optional daemon authenticates with
+#   DEEPSEEK_API_KEY  model credentials for runs executed by the bundled daemon
+name: dsh-team
+
+services:
+  team:
+    build:
+      context: ../..
+      dockerfile: deploy/team/Dockerfile
+    image: dsh-team:local
+    command: ["server"]
+    restart: unless-stopped
+    environment:
+      DSH_PUBLIC_URL: https://${DSH_TEAM_DOMAIN:-localhost}
+      DSH_TRUSTED_HOSTS: ${DSH_TEAM_DOMAIN:-localhost}
+    volumes:
+      - team-data:/data
+    expose:
+      - "3080"
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/dsh-team-entrypoint", "healthcheck"]
+      interval: 15s
+      timeout: 5s
+      start_period: 60s
+      retries: 5
+
+  tls:
+    image: caddy:2.8-alpine
+    restart: unless-stopped
+    depends_on:
+      team:
+        condition: service_healthy
+    environment:
+      DSH_TEAM_DOMAIN: ${DSH_TEAM_DOMAIN:-localhost}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+
+  daemon:
+    profiles: ["daemon"]
+    image: dsh-team:local
+    command: ["daemon"]
+    restart: unless-stopped
+    depends_on:
+      team:
+        condition: service_healthy
+    environment:
+      DSH_TEAM_SERVER_URL: http://team:3080
+      DSH_TEAM_TOKEN: ${DSH_TEAM_TOKEN:?set DSH_TEAM_TOKEN for the daemon}
+      DEEPSEEK_API_KEY: ${DEEPSEEK_API_KEY:-}
+    volumes:
+      - daemon-data:/data
+
+volumes:
+  team-data:
+  daemon-data:
+  caddy-data:
+  caddy-config:

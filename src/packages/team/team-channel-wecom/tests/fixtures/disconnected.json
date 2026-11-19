@@ -1,0 +1,1 @@
+{"cmd":"aibot_event_callback","headers":{"req_id":"ev-req-2"},"body":{"msgid":"evt2","aibotid":"aibfixture","msgtype":"event","event":{"eventtype":"disconnected_event"}}}

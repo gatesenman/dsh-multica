@@ -1,0 +1,11 @@
+dsh team server: https://{{ .Values.host }}
+
+Smoke test:
+  curl -fsS https://{{ .Values.host }}/api/team/v1/health
+
+CLI:
+  dsh-team login --server https://{{ .Values.host }} --token <token>
+{{- if not .Values.persistence.enabled }}
+
+WARNING: persistence is disabled; the dsh home (all team data) is lost when the pod restarts.
+{{- end }}

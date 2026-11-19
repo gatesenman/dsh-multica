@@ -1,0 +1,1 @@
+{"envelope_id":"e-bot","payload":{"event":{"type":"message","subtype":"bot_message","text":"echo","bot_id":"B0BOT","user":"U0BOT","ts":"1728500400.000600","channel":"D0DMCHAN","channel_type":"im"},"type":"event_callback","event_id":"Ev0BOT"},"type":"events_api","retry_attempt":0}

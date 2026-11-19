@@ -1,0 +1,42 @@
+{
+  "action": "closed",
+  "number": 3,
+  "pull_request": {
+    "id": 401,
+    "number": 3,
+    "user": {
+      "id": 2,
+      "login": "tea-dev",
+      "username": "tea-dev"
+    },
+    "title": "Add healthcheck",
+    "body": "resolves: DSH-31",
+    "state": "closed",
+    "html_url": "https://git.example.org/acme/infra/pulls/3",
+    "mergeable": false,
+    "merged": true,
+    "merged_at": "2026-10-08T11:00:00Z",
+    "head": {
+      "label": "dsh-30-health",
+      "ref": "dsh-30-health",
+      "sha": "feedbeef01"
+    },
+    "base": {
+      "label": "main",
+      "ref": "main",
+      "sha": "0a0a0a"
+    },
+    "additions": 40,
+    "deletions": 0,
+    "draft": false
+  },
+  "repository": {
+    "id": 12,
+    "name": "infra",
+    "full_name": "acme/infra",
+    "html_url": "https://git.example.org/acme/infra"
+  },
+  "sender": {
+    "login": "tea-dev"
+  }
+}

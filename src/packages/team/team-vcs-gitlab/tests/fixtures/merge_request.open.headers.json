@@ -1,0 +1,7 @@
+{
+  "content-type": "application/json",
+  "x-gitlab-event": "Merge Request Hook",
+  "x-gitlab-instance": "https://gitlab.example.com",
+  "x-gitlab-event-uuid": "0b6c2d55-1111-4c2c-9d55-000000000001",
+  "x-gitlab-token": "fixture-webhook-secret"
+}

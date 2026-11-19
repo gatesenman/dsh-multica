@@ -1,0 +1,17 @@
+{
+  "zen": "Keep it logically awesome.",
+  "hook_id": 9001,
+  "hook": {
+    "type": "Repository",
+    "events": [
+      "pull_request"
+    ]
+  },
+  "repository": {
+    "id": 55,
+    "name": "widgets",
+    "full_name": "acme/widgets",
+    "private": true,
+    "html_url": "https://github.com/acme/widgets"
+  }
+}

@@ -1,0 +1,22 @@
+# Bilingual-pair consistency record for team-self-hosting.md (docs/i18n/README.md): per heading
+# section, a hash of its English and Chinese blocks outside code blocks and generated regions.
+# After editing either side, bring the other along and re-record with:
+#   pnpm run verify-translation-pairing --write docs/user/guide/team-self-hosting.md
+/self-host-the-dsh-team-server:
+  en: 2e6c79670129d9f1
+  zh: 7d30935c932a92b4
+/self-host-the-dsh-team-server/what-runs:
+  en: befeeac5e181eac9
+  zh: c01e3e68f9239ead
+/self-host-the-dsh-team-server/docker-compose-smoke-test:
+  en: d2c6b0f4a984a072
+  zh: 5aac56d95cce2187
+/self-host-the-dsh-team-server/settings:
+  en: eaf1ed9daa438153
+  zh: 90604fd4d4dd4ab3
+/self-host-the-dsh-team-server/kubernetes-with-helm:
+  en: 69c1c0958bf727d7
+  zh: 6867ad686a6f1039
+/self-host-the-dsh-team-server/operate:
+  en: 9cbc9b667cedd525
+  zh: 92d3f578a86aec4f

@@ -1,0 +1,28 @@
+# Team profile patch layer owned by workstream WS-E (docs/multica-alignment/PLAN.md).
+# Only WS-E edits this file.
+#
+# IM channels: the channel service (installations, account binding,
+# /issue /new /clear, reply routing; webhook ingress at
+# /api/team/hooks/channel/<installationId>) plus one provider per platform.
+# The service activates once ctx.teamChat, ctx.teamBoard, ctx.teamWorkspaces,
+# ctx.credentials, and ctx.storageDomain are available; providers activate
+# with ctx.teamChannels. A provider holds no connection until an
+# installation of its kind exists, so mounting all five costs nothing idle.
+- insert:
+    - id: team-channels
+      name: '@deepseek-ai/dsh-team-channels'
+
+    - id: team-channel-slack
+      name: '@deepseek-ai/dsh-team-channel-slack'
+
+    - id: team-channel-lark
+      name: '@deepseek-ai/dsh-team-channel-lark'
+
+    - id: team-channel-dingtalk
+      name: '@deepseek-ai/dsh-team-channel-dingtalk'
+
+    - id: team-channel-wecom
+      name: '@deepseek-ai/dsh-team-channel-wecom'
+
+    - id: team-channel-telegram
+      name: '@deepseek-ai/dsh-team-channel-telegram'

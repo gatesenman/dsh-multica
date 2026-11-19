@@ -1,0 +1,13 @@
+Scheduled and webhook-triggered automations
+
+Usage: dsh-team autopilot <subcommand> [options]
+
+Subcommands:
+  list            List autopilots
+  view            Show one autopilot
+  create          Create an autopilot
+  run             Trigger an autopilot now
+  pause           Pause an autopilot
+  resume          Resume a paused autopilot
+  runs            Show the trigger history
+  rotate-webhook  Mint a new webhook token

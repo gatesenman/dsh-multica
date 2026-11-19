@@ -1,0 +1,11 @@
+# TLS front for the dsh team server. DSH_TEAM_DOMAIN=localhost (default) uses
+# Caddy's internal CA; a public domain gets an ACME certificate automatically.
+{$DSH_TEAM_DOMAIN:localhost} {
+	encode zstd gzip
+	# SSE must stream unbuffered.
+	@events path /api/team/v1/events
+	reverse_proxy @events team:3080 {
+		flush_interval -1
+	}
+	reverse_proxy team:3080
+}

@@ -1,0 +1,1 @@
+{"update_id":815000002,"message":{"message_id":42,"from":{"id":7001,"is_bot":false,"first_name":"Ada"},"chat":{"id":7001,"type":"private"},"date":1728500010,"text":"/issue Flaky CI on main","entities":[{"offset":0,"length":6,"type":"bot_command"}]}}

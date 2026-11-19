@@ -1,0 +1,19 @@
+Create an agent
+
+Usage: dsh-team agent create <name> --provider <kind> [--runtime <id>] [--model <id>] [--access <mode>]
+
+Options:
+  --provider <kind>        dsh, claude, codex, … (default dsh)
+  --runtime <id>           Pin to a runtime (default: any eligible)
+  --model <id>             Model id (dsh: provider/model)
+  --access <mode>          owner-only (default) or workspace
+  --access-member <email>  Repeatable: restrict runs to these members
+  --instructions <text|->  System instructions
+  --description <text>     Display description
+
+Global options:
+  --server <url>             Team server origin (env DSH_TEAM_SERVER_URL)
+  --token <token>            Bearer token (env DSH_TEAM_TOKEN)
+  -w, --workspace <slug|id>  Workspace (env DSH_TEAM_WORKSPACE; default from `workspace use`)
+  -o, --output <text|json>   Output format (default text)
+  -h, --help                 Show help

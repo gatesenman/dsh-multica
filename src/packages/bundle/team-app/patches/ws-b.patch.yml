@@ -1,0 +1,24 @@
+# Team profile patch layer owned by workstream WS-B (docs/multica-alignment/PLAN.md).
+# Only WS-B edits this file.
+#
+# Agents, squads, and skills (ctx.teamAgents); the durable run queue
+# (ctx.teamRuns); and trigger routing, prompt rendering, write-back, and
+# private agent chat (ctx.teamDispatch, ctx.teamChat). Their storage domains
+# (team_agents, team_runs, team_chat, team_dispatch) open through
+# ctx.storageDomain; the backend route is the storage-domain row's config.
+# They activate once WS-A provides teamAccess, teamBoard, and teamAuth.
+- insert:
+    - id: team-agents
+      name: '@deepseek-ai/dsh-team-agents'
+
+    - id: team-runs
+      name: '@deepseek-ai/dsh-team-runs'
+      config:
+        queuedExpiryMs: 7200000
+        maxAttempts: 2
+        retryDelayMs: 10000
+        dispatchedTimeoutMs: 300000
+        sweepIntervalMs: 15000
+
+    - id: team-dispatch
+      name: '@deepseek-ai/dsh-team-dispatch'

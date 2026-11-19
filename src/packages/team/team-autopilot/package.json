@@ -1,0 +1,56 @@
+{
+  "name": "@deepseek-ai/dsh-team-autopilot",
+  "description": "Autopilots: cron schedules, signed/idempotent webhooks, run-only or create-issue modes (ctx.teamAutopilots)",
+  "version": "0.2.1-alpha.2",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/deepseek-ai/deepseek-harness.git",
+    "directory": "packages/team/team-autopilot"
+  },
+  "type": "module",
+  "main": "lib/index.js",
+  "types": "lib/types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/types/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./src/*": "./src/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib/index.js",
+    "lib/types/**/*.d.ts"
+  ],
+  "license": "MIT",
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "workspace:~",
+    "@deepseek-ai/dsh-credentials": "workspace:*",
+    "@deepseek-ai/dsh-host-webserver": "workspace:*",
+    "@deepseek-ai/dsh-storage-domain": "workspace:*",
+    "@deepseek-ai/dsh-team-contracts": "workspace:*"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "workspace:~",
+    "@deepseek-ai/cordis-plugin-include": "workspace:~",
+    "@deepseek-ai/cordis-plugin-loader": "workspace:~",
+    "@deepseek-ai/dsh-credentials": "workspace:*",
+    "@deepseek-ai/dsh-host-webserver": "workspace:*",
+    "@deepseek-ai/dsh-storage": "workspace:*",
+    "@deepseek-ai/dsh-storage-domain": "workspace:*",
+    "@deepseek-ai/dsh-storage-json": "workspace:*",
+    "@deepseek-ai/dsh-team-contracts": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs-gitea": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs-github": "workspace:*",
+    "@deepseek-ai/dsh-team-vcs-gitlab": "workspace:*",
+    "@types/js-yaml": "^4.0.9",
+    "js-yaml": "^4.3.2"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh-schedule": "workspace:*",
+    "@deepseek-ai/schemastery": "workspace:~",
+    "zod": "^4.4.3"
+  }
+}

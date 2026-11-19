@@ -1,0 +1,46 @@
+{
+  "action": "closed",
+  "number": 42,
+  "pull_request": {
+    "url": "https://api.github.com/repos/acme/widgets/pulls/42",
+    "id": 1001,
+    "number": 42,
+    "html_url": "https://github.com/acme/widgets/pull/42",
+    "state": "closed",
+    "locked": false,
+    "title": "DSH-7 Fix login redirect",
+    "user": {
+      "login": "octo-dev",
+      "id": 7
+    },
+    "body": "Speeds up the redirect.\n\nRelated to DSH-9\nCloses DSH-8",
+    "draft": false,
+    "head": {
+      "label": "acme:dsh-7-login",
+      "ref": "dsh-7-login",
+      "sha": "abc123def456"
+    },
+    "base": {
+      "label": "acme:main",
+      "ref": "main",
+      "sha": "000111"
+    },
+    "merged": true,
+    "merged_at": "2026-10-08T10:00:00Z",
+    "mergeable": null,
+    "mergeable_state": "unknown",
+    "additions": 12,
+    "deletions": 3,
+    "changed_files": 2
+  },
+  "repository": {
+    "id": 55,
+    "name": "widgets",
+    "full_name": "acme/widgets",
+    "private": true,
+    "html_url": "https://github.com/acme/widgets"
+  },
+  "sender": {
+    "login": "octo-dev"
+  }
+}

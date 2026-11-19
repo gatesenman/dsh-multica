@@ -1,0 +1,44 @@
+{{- if .Values.daemon.enabled }}
+apiVersion: apps/v1
+kind: StatefulSet
+metadata:
+  name: {{ include "dsh-team.fullname" . }}-daemon
+  labels: {{- include "dsh-team.labels" . | nindent 4 }}
+    app.kubernetes.io/component: daemon
+spec:
+  serviceName: {{ include "dsh-team.fullname" . }}-daemon
+  replicas: {{ .Values.daemon.replicas }}
+  selector:
+    matchLabels: {{- include "dsh-team.selector" . | nindent 6 }}
+      app.kubernetes.io/component: daemon
+  template:
+    metadata:
+      labels: {{- include "dsh-team.selector" . | nindent 8 }}
+        app.kubernetes.io/component: daemon
+    spec:
+      securityContext: {{- toYaml .Values.podSecurityContext | nindent 8 }}
+      containers:
+        - name: daemon
+          image: {{ include "dsh-team.image" . }}
+          imagePullPolicy: {{ .Values.image.pullPolicy }}
+          args: ["daemon"]
+          securityContext: {{- toYaml .Values.securityContext | nindent 12 }}
+          env:
+            - name: DSH_TEAM_SERVER_URL
+              value: {{ printf "http://%s.%s.svc" (include "dsh-team.fullname" .) .Release.Namespace | quote }}
+          envFrom:
+            - secretRef:
+                name: {{ include "dsh-team.secretName" . }}
+          resources: {{- toYaml .Values.daemon.resources | nindent 12 }}
+          volumeMounts:
+            - name: data
+              mountPath: /data
+  volumeClaimTemplates:
+    - metadata:
+        name: data
+      spec:
+        accessModes: [ReadWriteOnce]
+        resources:
+          requests:
+            storage: {{ .Values.daemon.persistence.size }}
+{{- end }}

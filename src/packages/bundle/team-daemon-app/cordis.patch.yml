@@ -1,0 +1,15 @@
+# The dsh-team-daemon bundle patch: a headless runtime machine serving a
+# remote team Host. The daemon connects to $DSH_TEAM_SERVER_URL with the
+# daemon token in $DSH_TEAM_DAEMON_TOKEN; without both it logs why and stays
+# a backend registry only. Backends register into `ctx.teamBackends`.
+- insert:
+    - id: team-daemon
+      name: '@deepseek-ai/dsh-team-daemon'
+      config:
+        mode: remote
+        serverUrl: !!js process.env.DSH_TEAM_SERVER_URL
+        transport: !!js "process.env.DSH_TEAM_DAEMON_TRANSPORT === 'http' ? 'http' : 'websocket'"
+    - id: team-backend-dsh
+      name: '@deepseek-ai/dsh-team-backend-dsh'
+    - id: team-backend-cli
+      name: '@deepseek-ai/dsh-team-backend-cli'

@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: {{ include "dsh-team.fullname" . }}
+  labels: {{- include "dsh-team.labels" . | nindent 4 }}
+spec:
+  type: ClusterIP
+  selector: {{- include "dsh-team.selector" . | nindent 4 }}
+    app.kubernetes.io/component: server
+  ports:
+    - name: http
+      port: 80
+      targetPort: http

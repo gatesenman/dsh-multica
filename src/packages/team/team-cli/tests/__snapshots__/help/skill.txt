@@ -1,0 +1,7 @@
+List and import skills
+
+Usage: dsh-team skill <subcommand> [options]
+
+Subcommands:
+  list    List workspace skills
+  import  Import a skill from a URL or a local archive
