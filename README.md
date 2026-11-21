@@ -32,7 +32,7 @@
 
 ## 从源码运行
 
-源码在仓库根目录。请先阅读 `README.original.md` 与 `docs/development.zh.md` 中的工作区命令。典型入口：
+源码在仓库根目录。请先阅读 `docs/development.zh.md` 中的工作区命令。典型入口：
 
 ```bash
 # 按根 package.json / Makefile 安装并启动桌面或 Web
@@ -41,7 +41,16 @@
 
 ## 文档
 
-- [源码 README](README.original.md)
+- [中文](README.zh.md)
+- [LICENSE](LICENSE)
+- [docs/multica-alignment/PLAN.md](docs/multica-alignment/PLAN.md)
+- [safety notice](SAFETY.md)
+- [Web UI guide](docs/user/guide/index.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [development guide](docs/development.md)
+- [architecture documentation](docs/architecture.md)
+- [AGENTS.md](AGENTS.md)
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - [架构（中文）](docs/architecture.zh.md)
 - [开发（中文）](docs/development.zh.md)
 - [CLI 帮助（中文）](docs/cli-help.zh.md)
@@ -88,7 +97,7 @@
 
 ## Getting started
 
-Source is at the repository root. Start from `README.original.md` and `docs/development.md` for workspace commands. Typical entry:
+Source is at the repository root. Start from `docs/development.md` for workspace commands. Typical entry:
 
 ```bash
 # Install and start desktop or web using the root package.json / Makefile
@@ -97,7 +106,16 @@ User-guide screenshots for model setup are in `docs/user/guide/`.
 
 ## Documentation
 
-- [源码 README](README.original.md)
+- [中文](README.zh.md)
+- [LICENSE](LICENSE)
+- [docs/multica-alignment/PLAN.md](docs/multica-alignment/PLAN.md)
+- [safety notice](SAFETY.md)
+- [Web UI guide](docs/user/guide/index.md)
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [development guide](docs/development.md)
+- [architecture documentation](docs/architecture.md)
+- [AGENTS.md](AGENTS.md)
+- [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 - [架构（中文）](docs/architecture.zh.md)
 - [开发（中文）](docs/development.zh.md)
 - [CLI 帮助（中文）](docs/cli-help.zh.md)
@@ -105,4 +123,3 @@ User-guide screenshots for model setup are in `docs/user/guide/`.
 ## License
 
 Related package.json files (for example `package.json` and `apps/desktop/package.json`) declare MIT. See the `LICENSE` file at the repository root.
-
