@@ -38,7 +38,6 @@ Web / CLI) / Mehrflächen-dsh-Arbeitsbereich für Desktop, Web und CLI
 
 Der Quellcode liegt im Wurzelverzeichnis des Repositories. Lesen Sie zuerst die Arbeitsbereichsbefehle in `docs/development.zh.md`. Ein typischer Einstieg:
 
-```bash
 
 ## Technik
 
