@@ -38,7 +38,6 @@ Web / CLI) / Espace de travail dsh multi-surfaces pour bureau, Web et CLI
 
 Les sources sont à la racine du dépôt. Lisez d'abord les commandes d'espace de travail dans `docs/development.zh.md`. Un point d'entrée typique :
 
-```bash
 
 ## Pile technique
 

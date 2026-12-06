@@ -60,7 +60,6 @@ dsh-multica — dsh 多端工作區（桌面
 
 源碼在倉庫根目錄。請先閱讀 `docs/development.zh.md` 中的工作區命令。典型入口：
 
-```bash
 
 ## 技術棧
 

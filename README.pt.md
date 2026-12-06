@@ -38,7 +38,6 @@ Web / CLI) / Espaço de trabalho dsh de várias superfícies para ambiente de tr
 
 O código está na raiz do repositório. Leia primeiro os comandos do espaço de trabalho em `docs/development.zh.md`. Um ponto de entrada típico:
 
-```bash
 
 ## Stack tecnológica
 

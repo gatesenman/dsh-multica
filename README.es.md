@@ -38,7 +38,6 @@ Web / CLI) / Espacio de trabajo dsh de varias superficies para escritorio, web y
 
 El código está en la raíz del repositorio. Lea primero los comandos del espacio de trabajo en `docs/development.zh.md`. Una entrada típica:
 
-```bash
 
 ## Stack tecnológico
 

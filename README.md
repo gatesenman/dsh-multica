@@ -38,7 +38,6 @@ Web / CLI) / Multi-surface dsh workspace for desktop, web, and CLI
 
 Source is at the repository root. First read the workspace commands in `docs/development.zh.md`. A typical entry point:
 
-```bash
 
 ## Tech stack
 
