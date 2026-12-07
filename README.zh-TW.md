@@ -6,7 +6,7 @@ dsh-multica — dsh 多端工作區（桌面
 
 **0.2.1-alpha.2** · dsh 的多端工作區：桌面殼、Web、CLI 與插件體系，用於配置模型、會話和智能體運行時。
 
-*模型設置 / Model settings*
+*模型設定 / Model settings*
 
 *自定義模型提供商 / Custom model provider form*
 
@@ -30,9 +30,9 @@ dsh-multica — dsh 多端工作區（桌面
 
 ## 介面截圖
 
-![模型設置](docs/user/guide/providers-models-page.zh.png)
+![模型設定](docs/user/guide/providers-models-page.zh.png)
 
-*模型設置*
+*模型設定*
 
 ![自定義模型提供商](docs/user/guide/providers-custom-form.zh.png)
 
