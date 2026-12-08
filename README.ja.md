@@ -38,7 +38,6 @@ Web / CLI） / デスクトップ、Web、CLI 向けの複数面 dsh ワーク�
 
 ソースはリポジトリのルートにあります。まず `docs/development.zh.md` のワークスペースコマンドを読んでください。典型的な入り口：
 
-
 ## 技術スタック
 
 - TypeScript 単一リポジトリ（pnpm / 複数パッケージ）
@@ -68,8 +67,3 @@ Issue とプルリクエストを歓迎します。詳細は [CONTRIBUTING.md](C
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
