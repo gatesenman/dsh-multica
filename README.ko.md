@@ -38,7 +38,6 @@ Web / CLI) / 데스크톱, 웹, CLI를 위한 다중 표면 dsh 작업 공간
 
 소스는 저장소 루트에 있습니다. 먼저 `docs/development.zh.md`의 작업 공간 명령을 읽으세요. 일반적인 진입점:
 
-
 ## 기술 스택
 
 - TypeScript 단일 저장소(pnpm / 여러 패키지)
@@ -68,8 +67,3 @@ Web / CLI) / 데스크톱, 웹, CLI를 위한 다중 표면 dsh 작업 공간
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
