@@ -38,7 +38,6 @@ Web / CLI) / Espacio de trabajo dsh de varias superficies para escritorio, web y
 
 El código está en la raíz del repositorio. Lea primero los comandos del espacio de trabajo en `docs/development.zh.md`. Una entrada típica:
 
-
 ## Stack tecnológico
 
 - Monorepositorio TypeScript (pnpm / varios paquetes)
@@ -68,8 +67,3 @@ Este proyecto se publica bajo la licencia MIT. Consulte el archivo [LICENSE](LIC
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
