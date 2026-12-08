@@ -38,7 +38,6 @@ Web / CLI) / Multi-surface dsh workspace for desktop, web, and CLI
 
 Source is at the repository root. First read the workspace commands in `docs/development.zh.md`. A typical entry point:
 
-
 ## Tech stack
 
 - TypeScript monorepo (pnpm / multiple packages)
@@ -72,8 +71,3 @@ This project is licensed under the MIT license. See the [LICENSE](LICENSE) file 
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
