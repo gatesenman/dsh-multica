@@ -38,7 +38,6 @@ Web / CLI) / Espaço de trabalho dsh de várias superfícies para ambiente de tr
 
 O código está na raiz do repositório. Leia primeiro os comandos do espaço de trabalho em `docs/development.zh.md`. Um ponto de entrada típico:
 
-
 ## Stack tecnológica
 
 - Monorepositório TypeScript (pnpm / vários pacotes)
@@ -68,8 +67,3 @@ Este projeto é licenciado sob a licença MIT. Consulte o ficheiro [LICENSE](LIC
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-

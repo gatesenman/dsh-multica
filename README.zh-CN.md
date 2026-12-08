@@ -60,7 +60,6 @@ dsh-multica — dsh 多端工作区（桌面
 
 源码在仓库根目录。请先阅读 `docs/development.zh.md` 中的工作区命令。典型入口：
 
-
 ## 技术栈
 
 - TypeScript 单仓库（pnpm / 多 package）
@@ -94,8 +93,3 @@ dsh-multica — dsh 多端工作区（桌面
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-

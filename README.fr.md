@@ -38,7 +38,6 @@ Web / CLI) / Espace de travail dsh multi-surfaces pour bureau, Web et CLI
 
 Les sources sont à la racine du dépôt. Lisez d'abord les commandes d'espace de travail dans `docs/development.zh.md`. Un point d'entrée typique :
 
-
 ## Pile technique
 
 - Monodépôt TypeScript (pnpm / plusieurs paquets)
@@ -68,8 +67,3 @@ Ce projet est placé sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour l
 ```bash
 curl -s https://api.github.com/repos/gatesenman/dsh-multica/releases/latest | python3 -c "import sys,json; d=json.load(sys.stdin); print(d.get('tag_name'), d.get('html_url'))"
 ```
-
-## 版权说明
-
-Copyright © 2026 gaosichun540（ken · https://x.com/gaosichun540）
-
